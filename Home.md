@@ -16,7 +16,7 @@ To use the gold pan, right-click it in water. You'll have a chance of finding on
 
 # The Sluice
 
-![Sluice](http://i.imgur.com/36KNKzq.png)
+![Sluice](http://i.imgur.com/36KNKzq.png?2)
 
 The sluice, if water is directly above it, will occasionally spawn one gold nugget above it. A possible usage would be to create a large array of sluices and allow water to flow over it; the flowing water can push the gold nuggets towards a central location.
 
@@ -24,7 +24,7 @@ The sluice, upon receiving a [random block tick](http://minecraft.gamepedia.com/
 
 # The Iron Sluice
 
-![Iron sluice](http://i.imgur.com/zpLU6hy.png)
+![Iron sluice](http://i.imgur.com/zpLU6hy.png?2)
 
 The iron sluice functions much like the normal sluice - except it will only spawn gold nuggets when water has just flowed onto it or off of it. To automate the iron sluice, you could possibly use a dispenser or a piston to constantly toggle a water flow over it.
 
