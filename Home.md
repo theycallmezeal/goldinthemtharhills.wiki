@@ -2,6 +2,8 @@
 
 Gold In Them Thar Hills is a small little mod that's all about panning for gold.
 
+This mod was created for [The Modding Trials.](http://moddingtrials.xyz)
+
 # Items and Crafting
 
 ![Items in Gold In Them Thar Hills](http://i.imgur.com/7eOc2CQ.png)
