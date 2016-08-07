@@ -8,7 +8,7 @@ This mod was created for [The Modding Trials.](http://moddingtrials.xyz)
 
 ![Items in Gold In Them Thar Hills](http://i.imgur.com/7eOc2CQ.png)
 
-![Gold pan crafting recipe](http://i.imgur.com/ZZzlt7P.png) ![Sluice crafting recipe](http://i.imgur.com/yCPxvmA.png) ![Iron sluice crafting recipe](http://i.imgur.com/yCPxvmA.png)
+![Gold pan crafting recipe](http://i.imgur.com/ZZzlt7P.png) ![Sluice crafting recipe](http://i.imgur.com/yCPxvmA.png) ![Iron sluice crafting recipe](http://i.imgur.com/fLYV6Ym.png?1)
 
 # The Gold Pan
 
