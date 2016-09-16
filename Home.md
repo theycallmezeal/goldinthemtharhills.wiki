@@ -20,7 +20,7 @@ To use the gold pan, right-click it in water. You'll have a chance of finding on
 
 The sluice, if water is directly above it, will occasionally spawn one gold nugget above it. A possible usage would be to create a large array of sluices and allow water to flow over it; the flowing water can push the gold nuggets towards a central location.
 
-The sluice, upon receiving a [random block tick](http://minecraft.gamepedia.com/Tick#Block_tick), has a 5% chance of spawning a gold nugget. However, in an extreme hills biome, this percentage goes up to 7%.
+The sluice, upon receiving a [random block tick](http://minecraft.gamepedia.com/Tick#Block_tick), will spawn about 16 nuggets an hour. However, in an extreme hills biome, it will spawn a bonus of about 8 nuggets per hour.
 
 # The Iron Sluice
 
@@ -28,7 +28,7 @@ The sluice, upon receiving a [random block tick](http://minecraft.gamepedia.com/
 
 The iron sluice functions much like the normal sluice - except it will only spawn gold nuggets when water has just flowed onto it or off of it. To automate the iron sluice, you could possibly use a dispenser or a piston to constantly toggle a water flow over it.
 
-For this inconvenience and higher cost, the iron sluice has a 15% chance of spawning a gold nugget when water flows onto or off of it. However, in an extreme hills biome, this percentage goes up to 22%.
+For this inconvenience and higher cost, the iron sluice will spawn about 32 nuggets an hour, with an extreme hills bonus of 12 nuggets per hour.
 
 # Miscellany
 
